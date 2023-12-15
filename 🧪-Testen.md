@@ -1,3 +1,6 @@
+Ik heb een usertest uitgevoerd op het contact formulier.
+![image](https://github.com/gitazeinstra/fix-the-flow-interactive-website/assets/40466580/eec8402a-11b6-464c-9aef-5553754cde75)
+
 # Taken 
 Contact opnemen met b-RAIN
 
